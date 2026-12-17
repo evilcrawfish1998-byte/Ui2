@@ -1,0 +1,27 @@
+name: Build GlassUI APK
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+      - name: Unzip and Build APK
+        run: |
+          unzip -o GlassUI_S24Ultra_Android_Project.zip
+          cd GlassUI_S24Ultra
+          keytool -genkeypair -v -keystore release.keystore -alias glassui -keyalg RSA -keysize 2048 -validity 10000 -storepass glassui123 -keypass glassui123 -dname "CN=GlassUI, OU=Mobile, O=GlassUI, L=Bhubaneswar, S=Odisha, C=IN"
+          KEYSTORE_PATH=$PWD/release.keystore KEYSTORE_PASSWORD=glassui123 KEY_ALIAS=glassui KEY_PASSWORD=glassui123 gradle assembleRelease bundleRelease
+          mkdir -p ../dist
+          cp app/build/outputs/apk/release/app-release.apk ../dist/GlassUI-S24Ultra-Install.apk
+          cp app/build/outputs/bundle/release/app-release.aab ../dist/GlassUI-S24Ultra-PlayStore.aab
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GlassUI-S24Ultra-Install-and-PlayStore
+          path: dist/
