@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <version>1</version>
+    <category title="Transparent Glass Icons" />
+    <item drawable="ic_glass_phone" />
+    <item drawable="ic_glass_messages" />
+    <item drawable="ic_glass_camera" />
+    <item drawable="ic_glass_gallery" />
+    <item drawable="ic_glass_settings" />
+    <item drawable="ic_glass_clock" />
+    <item drawable="ic_glass_calendar" />
+    <item drawable="ic_glass_calculator" />
+    <item drawable="ic_glass_browser" />
+    <item drawable="ic_glass_mail" />
+    <item drawable="ic_glass_music" />
+    <item drawable="ic_glass_video" />
+    <item drawable="ic_glass_maps" />
+    <item drawable="ic_glass_notes" />
+    <item drawable="ic_glass_files" />
+    <item drawable="ic_glass_store" />
+    <item drawable="ic_glass_weather" />
+    <item drawable="ic_glass_contacts" />
+    <item drawable="ic_glass_social" />
+    <item drawable="ic_glass_chat" />
+</resources>

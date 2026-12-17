@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">GlassUI</string>
+    <string name="widget_clock_name">Glass Clock (Transparent)</string>
+    <string name="widget_battery_name">Glass Battery (Transparent)</string>
+    <string name="widget_note_name">Glass Note (Transparent)</string>
+    <string name="widget_calendar_name">Glass Date Strip (Transparent)</string>
+</resources>

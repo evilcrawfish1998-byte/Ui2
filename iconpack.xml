@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icon_pack" translatable="false">
+        <item>ic_glass_phone</item>
+        <item>ic_glass_messages</item>
+        <item>ic_glass_camera</item>
+        <item>ic_glass_gallery</item>
+        <item>ic_glass_settings</item>
+        <item>ic_glass_clock</item>
+        <item>ic_glass_calendar</item>
+        <item>ic_glass_calculator</item>
+        <item>ic_glass_browser</item>
+        <item>ic_glass_mail</item>
+        <item>ic_glass_music</item>
+        <item>ic_glass_video</item>
+        <item>ic_glass_maps</item>
+        <item>ic_glass_notes</item>
+        <item>ic_glass_files</item>
+        <item>ic_glass_store</item>
+        <item>ic_glass_weather</item>
+        <item>ic_glass_contacts</item>
+        <item>ic_glass_social</item>
+        <item>ic_glass_chat</item>
+    </string-array>
+</resources>
