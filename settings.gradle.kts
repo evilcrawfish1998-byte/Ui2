@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "GlassUI_S24Ultra"
-include(":app")
+
